@@ -1,0 +1,56 @@
+{
+  "total_J": 1.2633778349851079e+70,
+  "ordinary_percent": 4.930169232852444,
+  "dark_matter_percent": 26.59983076714756,
+  "dark_energy_percent": 68.47,
+  "Earth_Moon_kg": 6.04586e+24,
+  "sunlight_J": 2.091569362965495e+34,
+  "Earth_history_J": 5.433748194074712e+41,
+  "Earth_history_divided_by_sunlight": 25979287.56410243,
+  "Sun_J": 1.787093669297144e+47,
+  "people_cosmic": 10000000000,
+  "one_way_limit": {
+    "radius_billion_light_years": 16.691043796721576,
+    "ordinary_J": 6.228666531511311e+68,
+    "J_per_person": 6.228666531511311e+58,
+    "Earth_histories_per_person": 1.1462928183354955e+17,
+    "Suns_per_person": 348536097381.0073
+  },
+  "round_trip_limit": {
+    "outbound_fraction_c": 1,
+    "inbound_fraction_c": 1,
+    "radius_fraction": 0.5,
+    "volume_fraction": 0.125,
+    "radius_billion_light_years": 8.345521898360788,
+    "ordinary_J": 7.785833164389139e+67,
+    "J_per_person": 7.785833164389138e+57,
+    "Earth_histories_per_person": 1.4328660229193694e+16,
+    "Suns_per_person": 43567012172.625916
+  },
+  "round_trip_0.9c_out_0.1c_back": {
+    "outbound_fraction_c": 0.9,
+    "inbound_fraction_c": 0.1,
+    "radius_fraction": 0.09,
+    "volume_fraction": 0.0007289999999999999,
+    "radius_billion_light_years": 1.5021939417049421,
+    "ordinary_J": 4.540697901471745e+65,
+    "J_per_person": 4.540697901471745e+55,
+    "Earth_histories_per_person": 83564746456657.61,
+    "Suns_per_person": 254082814.9907543
+  },
+  "round_trip_0.9c_out_0.01c_back": {
+    "outbound_fraction_c": 0.9,
+    "inbound_fraction_c": 0.01,
+    "radius_fraction": 0.00989010989010989,
+    "volume_fraction": 9.67393915105544e-07,
+    "radius_billion_light_years": 0.1650762573302134,
+    "ordinary_J": 6.025574101805596e+62,
+    "J_per_person": 6.025574101805596e+52,
+    "Earth_histories_per_person": 110891669738.69432,
+    "Suns_per_person": 337171.69980101986
+  },
+  "recorded_history_percent": 0.00011013215859030837,
+  "before_recorded_history_percent": 99.9998898678414,
+  "people_land": 8000000000,
+  "acres_per_person": 4.602337729825955
+}
